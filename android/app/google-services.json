@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "703269388531",
+    "project_id": "duplicatephotofinder-102c1",
+    "storage_bucket": "duplicatephotofinder-102c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703269388531:android:c6a3f012c43f71dfa1b786",
+        "android_client_info": {
+          "package_name": "com.example.duplicatephotofinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXkwpxQ95oVGY196d6w79LUSqEfpDuWw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703269388531:android:8b0cd6a851388482a1b786",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXkwpxQ95oVGY196d6w79LUSqEfpDuWw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
